@@ -197,7 +197,7 @@
     per_km: ['per km', 'ಪ್ರತಿ ಕಿ.ಮೀ', 'ஒரு கி.மீ.க்கு'],
     a1_pre: ['Book by 11:59 PM and we deliver the next day. Choose 9 AM – 11 AM or 4 PM – 8 PM.', 'ರಾತ್ರಿ 11:59ರೊಳಗೆ ಬುಕ್ ಮಾಡಿ, ಮರುದಿನ ತಲುಪಿಸುತ್ತೇವೆ. 9 – 11 ಅಥವಾ 4 – 8 ಆಯ್ಕೆ ಮಾಡಿ.', 'இரவு 11:59க்குள் முன்பதிவு செய்யுங்கள், அடுத்த நாள் கொண்டு வருகிறோம். 9 – 11 அல்லது 4 – 8 தேர்வு செய்யுங்கள்.'],
     q2_pre: ['How do I pay?', 'ಹೇಗೆ ಪಾವತಿಸುವುದು?', 'எப்படி பணம் செலுத்துவது?'],
-    a2_pre: ['Online when you book, through Razorpay: UPI, card or net banking. You pay for the exact weight you book (weighed before cleaning) plus delivery. Nothing to pay at the door. After cleaning, it weighs less.', 'ಬುಕ್ ಮಾಡುವಾಗಲೇ Razorpay ಮೂಲಕ ಆನ್‌ಲೈನ್: UPI, ಕಾರ್ಡ್ ಅಥವಾ ನೆಟ್ ಬ್ಯಾಂಕಿಂಗ್. ನೀವು ಬುಕ್ ಮಾಡಿದ ನಿಖರ ತೂಕಕ್ಕೆ (ಸ್ವಚ್ಛಗೊಳಿಸುವ ಮೊದಲು) ಮತ್ತು ಡೆಲಿವರಿಗೆ ಪಾವತಿ. ಬಾಗಿಲಲ್ಲಿ ಏನೂ ಪಾವತಿಸಬೇಕಿಲ್ಲ. ಸ್ವಚ್ಛಗೊಳಿಸಿದ ನಂತರ ತೂಕ ಕಡಿಮೆಯಾಗುತ್ತದೆ.', 'முன்பதிவின்போதே Razorpay மூலம் ஆன்லைனில்: UPI, கார்டு அல்லது நெட் பேங்கிங். நீங்கள் முன்பதிவு செய்த சரியான எடைக்கும் (சுத்தம் செய்வதற்கு முன்) டெலிவரிக்கும் கட்டணம். வாசலில் எதுவும் செலுத்த வேண்டாம். சுத்தம் செய்த பின் எடை குறையும்.'],
+    a2_pre: ['Online when you book. The app shows how, for example by UPI from any UPI app. You pay for the exact weight you book (weighed before cleaning) plus delivery. Nothing to pay at the door. After cleaning, it weighs less.', 'ಬುಕ್ ಮಾಡುವಾಗಲೇ ಆನ್‌ಲೈನ್. ಹೇಗೆ ಎಂದು ಆ್ಯಪ್ ತೋರಿಸುತ್ತದೆ, ಉದಾಹರಣೆಗೆ ಯಾವುದೇ UPI ಆ್ಯಪ್ ಮೂಲಕ. ನೀವು ಬುಕ್ ಮಾಡಿದ ನಿಖರ ತೂಕಕ್ಕೆ (ಸ್ವಚ್ಛಗೊಳಿಸುವ ಮೊದಲು) ಮತ್ತು ಡೆಲಿವರಿಗೆ ಪಾವತಿ. ಬಾಗಿಲಲ್ಲಿ ಏನೂ ಪಾವತಿಸಬೇಕಿಲ್ಲ. ಸ್ವಚ್ಛಗೊಳಿಸಿದ ನಂತರ ತೂಕ ಕಡಿಮೆಯಾಗುತ್ತದೆ.', 'முன்பதிவின்போதே ஆன்லைனில். எப்படி என்று ஆப் காட்டும், உதாரணமாக எந்த UPI ஆப் மூலமும். நீங்கள் முன்பதிவு செய்த சரியான எடைக்கும் (சுத்தம் செய்வதற்கு முன்) டெலிவரிக்கும் கட்டணம். வாசலில் எதுவும் செலுத்த வேண்டாம். சுத்தம் செய்த பின் எடை குறையும்.'],
     q8: ['Can I cancel my order?', 'ಆರ್ಡರ್ ರದ್ದು ಮಾಡಬಹುದೇ?', 'ஆர்டரை ரத்து செய்யலாமா?'],
     a8: ['Yes, free, until 9 AM on the delivery day, before we start cleaning. Open the Orders tab in the app and tap Cancel.', 'ಹೌದು, ಡೆಲಿವರಿ ದಿನ ಬೆಳಿಗ್ಗೆ 9ರವರೆಗೆ ಉಚಿತವಾಗಿ, ಸ್ವಚ್ಛಗೊಳಿಸುವ ಮೊದಲು. ಆ್ಯಪ್‌ನ ಆರ್ಡರ್‌ಗಳ ಟ್ಯಾಬ್ ತೆರೆದು ರದ್ದು ಒತ್ತಿ.', 'ஆம், டெலிவரி நாள் காலை 9 வரை இலவசமாக, சுத்தம் செய்யத் தொடங்கும் முன். ஆப்பில் ஆர்டர்கள் பகுதியைத் திறந்து ரத்து அழுத்துங்கள்.'],
     a8_pre: ['No. Once an order is booked and paid, it cannot be cancelled, because we buy and prepare the fish for you. Please check the items, weight and day before you pay.', 'ಇಲ್ಲ. ಬುಕ್ ಮಾಡಿ ಪಾವತಿಸಿದ ನಂತರ ಆರ್ಡರ್ ರದ್ದು ಮಾಡಲು ಆಗುವುದಿಲ್ಲ, ಏಕೆಂದರೆ ನಿಮಗಾಗಿ ಮೀನು ತಂದು ಸಿದ್ಧಪಡಿಸುತ್ತೇವೆ. ಪಾವತಿಸುವ ಮೊದಲು ಐಟಂ, ತೂಕ ಮತ್ತು ದಿನವನ್ನು ಪರಿಶೀಲಿಸಿ.', 'இல்லை. முன்பதிவு செய்து பணம் செலுத்திய பிறகு ஆர்டரை ரத்து செய்ய முடியாது, ஏனெனில் உங்களுக்காக மீன் வாங்கித் தயார் செய்கிறோம். பணம் செலுத்தும் முன் பொருட்கள், எடை, நாளைச் சரிபார்க்கவும்.'],
@@ -319,7 +319,7 @@
 
   // ---------- Towns ----------
   // 'door': book before 9 AM, fixed weight, pay at the door, zones, cancel until 9 AM.
-  // 'pre': book by 11:59 PM for the next day, pay online (Razorpay), fixed weight,
+  // 'pre': book by 11:59 PM for the next day, pay online, fixed weight,
   //        Rs 15 per km up to 15 km, no cancelling. soon: shows "opening soon".
   var TOWNS = {
     blr: { slug: 'bangalore', mode: 'door', soon: false, phone: '8903751421',
