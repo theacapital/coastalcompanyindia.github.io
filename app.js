@@ -14,6 +14,19 @@
     nav_app: ['Get the app', 'ಆ್ಯಪ್ ಪಡೆಯಿರಿ', 'ஆப் பெறுங்கள்'],
     order_btn: ['Order online', 'ಆನ್‌ಲೈನ್ ಆರ್ಡರ್', 'ஆன்லைனில் ஆர்டர்'],
     login_btn: ['Login', 'ಲಾಗಿನ್', 'உள்நுழைய'],
+    order_short: ['Order', 'ಆರ್ಡರ್', 'ஆர்டர்', 'ऑर्डर'],
+    apk_note: [
+      "Android app · v1.3.17 · 74 MB — after download, allow 'Install unknown apps'",
+      "ಆಂಡ್ರಾಯ್ಡ್ ಆ್ಯಪ್ · v1.3.17 · 74 MB — ಡೌನ್‌ಲೋಡ್ ಆದ ನಂತರ 'Install unknown apps' ಅನುಮತಿಸಿ",
+      "ஆண்ட்ராய்டு ஆப் · v1.3.17 · 74 MB — பதிவிறக்கிய பின் 'Install unknown apps' அனுமதியை இயக்குங்கள்",
+      "Android ऐप · v1.3.17 · 74 MB — डाउनलोड के बाद 'Install unknown apps' की अनुमति दें"
+    ],
+    apk_desk: [
+      'Android phone? Open this page on your phone to download the app.',
+      'ಆಂಡ್ರಾಯ್ಡ್ ಫೋನ್ ಇದೆಯೇ? ಆ್ಯಪ್ ಡೌನ್‌ಲೋಡ್ ಮಾಡಲು ಈ ಪುಟವನ್ನು ನಿಮ್ಮ ಫೋನ್‌ನಲ್ಲಿ ತೆರೆಯಿರಿ.',
+      'ஆண்ட்ராய்டு போன் உள்ளதா? ஆப்பைப் பதிவிறக்க இந்தப் பக்கத்தை உங்கள் போனில் திறங்கள்.',
+      'Android फ़ोन है? ऐप डाउनलोड करने के लिए यह पेज अपने फ़ोन पर खोलें।'
+    ],
     order_note: [
       'iPhone or any phone: tap Order online. It works in the browser, no app needed.',
       'ಐಫೋನ್ ಅಥವಾ ಯಾವುದೇ ಫೋನ್: ಆನ್‌ಲೈನ್ ಆರ್ಡರ್ ಒತ್ತಿ. ಬ್ರೌಸರ್‌ನಲ್ಲೇ ಕೆಲಸ ಮಾಡುತ್ತದೆ, ಆ್ಯಪ್ ಬೇಕಿಲ್ಲ.',
@@ -384,7 +397,7 @@
       b.setAttribute('aria-pressed', String(k === town));
     });
     var t = T0();
-    document.querySelectorAll('[data-tel]').forEach(function (a) { a.href = 'tel:' + t.phone; a.textContent = t.phone; });
+    document.querySelectorAll('[data-tel]').forEach(function (a) { a.href = 'tel:+91' + t.phone; a.textContent = t.phone; });
     document.getElementById('sig-wa').href = 'https://wa.me/91' + t.phone + '?text=' + encodeURIComponent('Hi Coastal Company, tell me when the seafood pickle and masala are ready.');
     document.querySelectorAll('[data-wa]').forEach(function (a) { a.href = 'https://wa.me/91' + t.phone; });
     var soon = document.getElementById('soon-note');
@@ -698,11 +711,28 @@
   }
 
   // ---------- Events ----------
-  document.querySelector('.lang').addEventListener('click', function (e) {
-    var b = e.target.closest('button[data-lang]'); if (!b) return;
-    lang = b.getAttribute('data-lang');
-    try { localStorage.setItem('coastal_lang', lang); } catch (err) {}
-    renderAll();
+  document.querySelectorAll('.lang').forEach(function (g) {
+    g.addEventListener('click', function (e) {
+      var b = e.target.closest('button[data-lang]'); if (!b) return;
+      lang = b.getAttribute('data-lang');
+      try { localStorage.setItem('coastal_lang', lang); } catch (err) {}
+      renderAll();
+    });
+  });
+
+  // Menu button: shows the section links on screens too narrow for the header nav.
+  var menuBtn = document.getElementById('menu-btn'), siteNav = document.getElementById('site-nav');
+  function setMenu(open) {
+    menuBtn.setAttribute('aria-expanded', String(open));
+    siteNav.classList.toggle('open', open);
+  }
+  menuBtn.addEventListener('click', function () { setMenu(menuBtn.getAttribute('aria-expanded') !== 'true'); });
+  siteNav.addEventListener('click', function (e) { if (e.target.closest('a')) setMenu(false); });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && siteNav.classList.contains('open')) { setMenu(false); menuBtn.focus(); }
+  });
+  document.addEventListener('click', function (e) {
+    if (siteNav.classList.contains('open') && !e.target.closest('#site-nav, #menu-btn')) setMenu(false);
   });
   document.getElementById('town-switch').addEventListener('click', function (e) {
     var b = e.target.closest('button[data-town]'); if (!b) return;

@@ -3,9 +3,9 @@
     "short_name": "Coastal",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "Order fresh seafood from Coastal Company, Bangalore.",
+    "background_color": "#06244A",
+    "theme_color": "#06244A",
+    "description": "Pre-book fresh fish, prawns and squid from Coastal Company in Bangalore, Coimbatore and Dharapuram.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [

@@ -1,60 +1,84 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <!--
-    If you are serving your web app in a path other than the root, change the
-    href value below to reflect the base path you are serving from.
-
-    The path provided below has to start and end with a slash "/" in order for
-    it to work correctly.
-
-    For more details:
-    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
-
-    This is a placeholder for base href that will be replaced by the value of
-    the `--base-href` argument provided to `flutter build`.
-  -->
   <base href="/order/">
 
   <meta charset="UTF-8">
   <meta content="IE=Edge" http-equiv="X-UA-Compatible">
-  <meta name="description" content="Order fresh seafood from Coastal Company, Bangalore.">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#06244A">
+  <meta name="description" content="Order fresh fish, prawns and squid online from Coastal Company in Bangalore, Coimbatore and Dharapuram. Pre-book before 9 AM, cleaned and cut the way you cook, delivered the same day.">
 
-  <!--
-    Uncomment the tag below to lay the app out underneath the parts of the
-    screen that the device obstructs, such as a display cutout, the rounded
-    corners of the screen, or a home indicator.
-
-    Without it, the browser keeps the app clear of them, and `SafeArea` and
-    `MediaQuery.paddingOf` report no padding. With it, the app covers the whole
-    screen, and it is up to the app to keep its own content out of the way,
-    which is what `SafeArea` is for.
-  -->
-  <!-- <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"> -->
-
-  <!-- iOS meta tags & icons -->
   <meta name="mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="Coastal Company">
   <link rel="apple-touch-icon" href="icons/Icon-192.png">
-
-  <!-- Favicon -->
   <link rel="icon" type="image/png" href="favicon.png"/>
 
   <title>Coastal Company · Order online</title>
   <link rel="manifest" href="manifest.json">
   <!-- Razorpay checkout (online payment in Coimbatore and Dharapuram). -->
   <script src="https://checkout.razorpay.com/v1/checkout.js" defer></script>
+
+  <style>
+    html, body { margin: 0; background: #06244A; }
+    #cc-splash {
+      position: fixed; inset: 0; z-index: 2147483647;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      gap: 18px; padding: 24px; box-sizing: border-box; text-align: center;
+      background: #06244A; color: #FBF6EC;
+      font-family: Montserrat, "Segoe UI", Roboto, Arial, sans-serif;
+      transition: opacity .4s ease;
+    }
+    #cc-splash.cc-hide { opacity: 0; pointer-events: none; }
+    #cc-splash img { width: 96px; height: 96px; border-radius: 22px; }
+    #cc-splash .cc-spin {
+      width: 36px; height: 36px; border-radius: 50%;
+      border: 3px solid rgba(251, 246, 236, .25); border-top-color: #D9AE72;
+      animation: cc-spin .9s linear infinite;
+    }
+    #cc-splash p { margin: 0; font-size: 16px; font-weight: 600; letter-spacing: .02em; }
+    #cc-splash small { font-size: 13px; color: rgba(251, 246, 236, .78); max-width: 280px; line-height: 1.5; }
+    @keyframes cc-spin { to { transform: rotate(360deg); } }
+    @media (prefers-reduced-motion: reduce) {
+      #cc-splash { transition: none; }
+      #cc-splash .cc-spin { animation: none; border-top-color: rgba(251, 246, 236, .25); border-right-color: #D9AE72; }
+    }
+    .cc-noscript {
+      position: fixed; inset: 0; display: flex; align-items: center; justify-content: center;
+      padding: 24px; background: #06244A; color: #FBF6EC; text-align: center;
+      font: 600 16px/1.5 Montserrat, "Segoe UI", Roboto, Arial, sans-serif; z-index: 2147483647;
+    }
+    .cc-noscript a { color: #D9AE72; }
+  </style>
 </head>
 <body>
-  <!--
-    You can customize the "flutter_bootstrap.js" script.
-    This is useful to provide a custom configuration to the Flutter loader
-    or to give the user feedback during the initialization process.
-
-    For more details:
-    * https://docs.flutter.dev/platform-integration/web/initialization
-  -->
+  <div id="cc-splash" role="status" aria-live="polite">
+    <img src="icons/Icon-192.png" alt="Coastal Company" width="96" height="96">
+    <div class="cc-spin" aria-hidden="true"></div>
+    <p>Loading your order page…</p>
+    <small>First time can take a few seconds on mobile data.</small>
+  </div>
+  <noscript>
+    <div class="cc-noscript">
+      <p>Please turn on JavaScript to order online, or WhatsApp us on <a href="https://wa.me/918903751421">8903751421</a>.</p>
+    </div>
+  </noscript>
+  <script>
+    (function () {
+      var done = false;
+      function hideSplash() {
+        if (done) return;
+        done = true;
+        var s = document.getElementById('cc-splash');
+        if (!s) return;
+        s.classList.add('cc-hide');
+        setTimeout(function () { if (s.parentNode) s.parentNode.removeChild(s); }, 450);
+      }
+      window.addEventListener('flutter-first-frame', hideSplash);
+      setTimeout(hideSplash, 60000);
+    })();
+  </script>
   <script src="flutter_bootstrap.js" async></script>
 </body>
 </html>
