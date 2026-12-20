@@ -16,10 +16,10 @@
     login_btn: ['Login', 'ಲಾಗಿನ್', 'உள்நுழைய'],
     order_short: ['Order', 'ಆರ್ಡರ್', 'ஆர்டர்', 'ऑर्डर'],
     apk_note: [
-      "Android app · v1.3.17 · 74 MB — after download, allow 'Install unknown apps'",
-      "ಆಂಡ್ರಾಯ್ಡ್ ಆ್ಯಪ್ · v1.3.17 · 74 MB — ಡೌನ್‌ಲೋಡ್ ಆದ ನಂತರ 'Install unknown apps' ಅನುಮತಿಸಿ",
-      "ஆண்ட்ராய்டு ஆப் · v1.3.17 · 74 MB — பதிவிறக்கிய பின் 'Install unknown apps' அனுமதியை இயக்குங்கள்",
-      "Android ऐप · v1.3.17 · 74 MB — डाउनलोड के बाद 'Install unknown apps' की अनुमति दें"
+      "Android app · v1.3.18 · 74 MB — after download, allow 'Install unknown apps'",
+      "ಆಂಡ್ರಾಯ್ಡ್ ಆ್ಯಪ್ · v1.3.18 · 74 MB — ಡೌನ್‌ಲೋಡ್ ಆದ ನಂತರ 'Install unknown apps' ಅನುಮತಿಸಿ",
+      "ஆண்ட்ராய்டு ஆப் · v1.3.18 · 74 MB — பதிவிறக்கிய பின் 'Install unknown apps' அனுமதியை இயக்குங்கள்",
+      "Android ऐप · v1.3.18 · 74 MB — डाउनलोड के बाद 'Install unknown apps' की अनुमति दें"
     ],
     apk_desk: [
       'Android phone? Open this page on your phone to download the app.',
