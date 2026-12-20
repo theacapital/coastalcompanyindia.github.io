@@ -26,7 +26,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <!-- Kannada and Tamil letters (Cinzel and Montserrat have Latin only) -->
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Kannada:wght@400;600;700&family=Noto+Sans+Tamil:wght@400;600;700&family=Noto+Serif+Kannada:wght@600&family=Noto+Serif+Tamil:wght@600&display=swap">
-  <link rel="stylesheet" href="styles.css?v=20">
+  <link rel="stylesheet" href="styles.css?v=21">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -174,6 +174,10 @@
           <h2 data-i18n="catch_title">Today's catch</h2>
           <p data-i18n="catch_sub">Prices are per kg, weighed before cleaning. After cleaning, it weighs less.</p>
         </div>
+      </div>
+      <!-- The fisherman (fisher.js). Decoration only. -->
+      <div class="fisher" id="fisher" aria-hidden="true"></div>
+      <div class="wrap">
         <div class="filters" role="tablist" id="filters"></div>
         <div class="catch-grid" id="catch-grid"></div>
         <p class="note light" data-i18n="sample_note">Sample prices for preview. Live prices are set every morning in the app.</p>
@@ -335,6 +339,7 @@
 
   <script src="hi.js?v=14"></script>
   <script src="recipes.js?v=5"></script>
-  <script src="app.js?v=25"></script>
+  <script src="app.js?v=26"></script>
+  <script src="fisher.js?v=1"></script>
 </body>
 </html>

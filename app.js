@@ -466,7 +466,7 @@
   function renderCatch() {
     var list = townItems().filter(function (i) { return filter === 'all' || i.cat === filter; });
     document.getElementById('catch-grid').innerHTML = list.map(function (i, n) {
-      return '<article class="fish-card' + (isOut(i) ? ' out' : '') + '" style="animation-delay:' + (n * 50) + 'ms">' +
+      return '<article class="fish-card' + (isOut(i) ? ' out' : '') + '" data-id="' + esc(i.id) + '" data-cat="' + esc(i.cat) + '" style="animation-delay:' + (n * 50) + 'ms">' +
         (isOut(i) ? '<span class="sold">' + esc(tr('sold_out')) + '</span>' : '') +
         '<div class="art' + (photoOf(i) ? ' photo' : '') + '">' + (photoOf(i) ? '<img src="' + esc(photoOf(i)) + '" alt="' + esc(pick(i.name)) + '" loading="lazy" width="900" height="600">' : art(i.cat, '#06244A', '#FFFFFF', '#AE7E44', i.id)) + '</div>' +
         '<div class="cat">' + esc(pick(CATS[i.cat])) + '</div>' +
